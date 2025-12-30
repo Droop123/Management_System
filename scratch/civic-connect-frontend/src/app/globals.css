@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  /* Professional Civic Theme */
+  --background: #ffffff;
+  --foreground: #0f172a; /* Slate 900 - Softer than pure black */
+  
+  /* Primary: Deep Royal Blue / Navy - Represents Trust & Authority */
+  --primary: #0f4c81; 
+  --primary-foreground: #ffffff;
+
+  /* Secondary: Soft Gray/Blue - Technical & Clean */
+  --secondary: #f1f5f9; /* Slate 100 */
+  --secondary-foreground: #0f172a;
+
+  /* Accents for interactions */
+  --accent: #e2e8f0;
+  --accent-foreground: #0f172a;
+
+  /* Muted text for descriptions */
+  --muted: #64748b;
+  --muted-foreground: #64748b;
+
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #0f4c81;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}

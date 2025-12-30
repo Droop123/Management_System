@@ -1,0 +1,184 @@
+
+==================== Users (accounts) ====================
+Total Count: 8
+
+--- Entry 1 ---
+id: 9
+last_login: None
+is_superuser: False
+username: GR33N
+first_name: 
+last_name: 
+email: wolfakami7@gmail.com
+is_staff: False
+is_active: True
+date_joined: 2025-12-09 17:43:07.030230+00:00
+role: ADMIN
+phone_number: 
+address: 
+
+--- Entry 2 ---
+id: 10
+last_login: None
+is_superuser: False
+username: Silverhand0007
+first_name: 
+last_name: 
+email: admin@cms.com
+is_staff: False
+is_active: True
+date_joined: 2025-12-09 17:45:23.913096+00:00
+role: USER
+phone_number: 
+address: 
+
+--- Entry 3 ---
+id: 11
+last_login: None
+is_superuser: False
+username: GR33Nmini
+first_name: 
+last_name: 
+email: wolfakami7@gmail.com
+is_staff: False
+is_active: True
+date_joined: 2025-12-09 17:57:32.683870+00:00
+role: DONOR
+phone_number: 
+address: 
+
+--- Entry 4 ---
+id: 12
+last_login: None
+is_superuser: False
+username: testuser_repro_2
+first_name: 
+last_name: 
+email: testrepro2@example.com
+is_staff: False
+is_active: True
+date_joined: 2025-12-10 22:01:37.050780+00:00
+role: USER
+phone_number: 
+address: 
+
+--- Entry 5 ---
+id: 13
+last_login: None
+is_superuser: False
+username: testuser_a1990063
+first_name: 
+last_name: 
+email: testuser_a1990063@example.com
+is_staff: False
+is_active: True
+date_joined: 2025-12-10 22:06:48.638105+00:00
+role: USER
+phone_number: 
+address: 
+
+--- Entry 6 ---
+id: 14
+last_login: None
+is_superuser: False
+username: Aliusaid
+first_name: 
+last_name: 
+email: aliusaid2@gmail.com
+is_staff: False
+is_active: True
+date_joined: 2025-12-11 02:20:12.315674+00:00
+role: USER
+phone_number: 
+address: 
+
+--- Entry 7 ---
+id: 15
+last_login: None
+is_superuser: False
+username: testuser_02b5aa1b
+first_name: 
+last_name: 
+email: testuser_02b5aa1b@example.com
+is_staff: False
+is_active: True
+date_joined: 2025-12-11 02:21:59.361419+00:00
+role: USER
+phone_number: 
+address: 
+
+--- Entry 8 ---
+id: 16
+last_login: None
+is_superuser: False
+username: M.Umar007
+first_name: 
+last_name: 
+email: Umar007@gmail.com
+is_staff: False
+is_active: True
+date_joined: 2025-12-11 02:36:10.013366+00:00
+role: DONOR
+phone_number: 
+address: 
+
+==================== Complaints ====================
+Total Count: 3
+
+--- Entry 1 ---
+id: 5
+title: Test Complaint
+description: Fix the road
+category: INFRASTRUCTURE
+status: PENDING
+created_by_id: 13
+created_at: 2025-12-10 22:06:59.831123+00:00
+location: Main St
+image: 
+
+--- Entry 2 ---
+id: 6
+title: Test Complaint
+description: Fix the road
+category: INFRASTRUCTURE
+status: PENDING
+created_by_id: 15
+created_at: 2025-12-11 02:22:07.476538+00:00
+location: Main St
+image: 
+
+--- Entry 3 ---
+id: 7
+title: Pothole Near my house
+description: This pothole was caused due to rain after that many incidents have taken place causing discomfort to residents
+category: Infrastructure
+status: PENDING
+created_by_id: 14
+created_at: 2025-12-11 04:23:02.222309+00:00
+location: Malir Karachi
+image: complaints_images/images.jfif
+
+==================== Donations ====================
+Total Count: 2
+
+--- Entry 1 ---
+id: 3
+donor_id: 11
+amount: 100000.00
+project_name: Kid's Health
+type: Health
+status: PENDING
+date: 2025-12-09 17:58:01.055886+00:00
+
+--- Entry 2 ---
+id: 4
+donor_id: 16
+amount: 10000.00
+project_name: Indus Hospital Foundation
+type: Health
+status: PENDING
+date: 2025-12-11 02:37:49.339418+00:00
+
+==================== Activities (volunteers) ====================
+Total Count: 0
+No entries found.
